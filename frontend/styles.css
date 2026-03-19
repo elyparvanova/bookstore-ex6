@@ -1,0 +1,19 @@
+body { font-family: system-ui, -apple-system, Arial, sans-serif; }
+.container { max-width: 1100px; }
+.meta { font-size: 0.9em; color: #555; margin-top: 6px; }
+
+#books ul { list-style: none; padding-left: 0; }
+#books li { display: flex; align-items: center; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #eee; }
+#books li .info { flex: 1; }
+
+#add-msg { margin-top: 8px; }
+
+/* undo bar */
+#undo { margin: 12px 0; }
+.undo-bar { display: inline-flex; align-items: center; gap: 12px; background: #222; color: #fff; padding: 8px 12px; border-radius: 6px; }
+.undo-bar button { background: #fff; color: #222; border: none; padding: 6px 8px; cursor: pointer; border-radius: 4px; }
+.undo-bar .msg { opacity: 0.95; }
+
+/* Ensure actions wrapper fills table cell height so row height stays consistent */
+.actions-wrap { height: 100%; }
+.actions-wrap > .btn { line-height: 1; }
